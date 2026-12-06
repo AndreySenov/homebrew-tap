@@ -5,13 +5,13 @@
 class Rioni < Formula
   desc "Rioni is a free and open-source DNS proxy server."
   homepage "https://github.com/AndreySenov/rioni"
-  version "1.3.0"
+  version "1.4.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/AndreySenov/rioni/releases/download/v1.3.0/rioni-1.3.0-darwin-x86_64.tar.gz"
-      sha256 "203350f659980e84faa7878fd68758c96ef0a8b8bfb6fd50cdf8765dc9af0e6b"
+      url "https://github.com/AndreySenov/rioni/releases/download/v1.4.0/rioni-1.4.0-darwin-x86_64.tar.gz"
+      sha256 "b23e27b0ad5a4073e2d73f1cc6598e68408c03e89006e3989988d59e167f4bfa"
 
       define_method(:install) do
         bin.install "rioni"
@@ -24,8 +24,8 @@ class Rioni < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/AndreySenov/rioni/releases/download/v1.3.0/rioni-1.3.0-darwin-arm64.tar.gz"
-      sha256 "0e6cc04bec96c8b64604acd1cdf68bbdd7f65bc814d82bf06b1a36900ed18f84"
+      url "https://github.com/AndreySenov/rioni/releases/download/v1.4.0/rioni-1.4.0-darwin-arm64.tar.gz"
+      sha256 "f7aade6fe112d30e449f5224ea34e9bf6a7f946921f78f92b76a677793be84f6"
 
       define_method(:install) do
         bin.install "rioni"
@@ -41,8 +41,8 @@ class Rioni < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/AndreySenov/rioni/releases/download/v1.3.0/rioni-1.3.0-linux-x86_64.tar.gz"
-      sha256 "19bb8cd57313c8304cb4b78a43ab2eb960ebacfbea968330ffc4c296c27c9ac0"
+      url "https://github.com/AndreySenov/rioni/releases/download/v1.4.0/rioni-1.4.0-linux-x86_64.tar.gz"
+      sha256 "2d45730e90c09f81765f3bff691e1772f0b94e97faf730053faa213c35882edf"
       define_method(:install) do
         bin.install "rioni"
         (etc/"rioni/configs").install "configs/rioni.cfg.yml"
@@ -54,8 +54,8 @@ class Rioni < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/AndreySenov/rioni/releases/download/v1.3.0/rioni-1.3.0-linux-arm64.tar.gz"
-      sha256 "f804b3d60c1bc9f1eec3a129cac69cde36642af1985593a463ba9e6c28c77e93"
+      url "https://github.com/AndreySenov/rioni/releases/download/v1.4.0/rioni-1.4.0-linux-arm64.tar.gz"
+      sha256 "62b36813b39d9dc56028212c6665ca773af1e2a1beb39b790423386fbb4b8256"
       define_method(:install) do
         bin.install "rioni"
         (etc/"rioni/configs").install "configs/rioni.cfg.yml"
